@@ -1,0 +1,1 @@
+Reads host specs piped from the clipboard, probes SMTP banners with SHA256 checksums, and outputs compact JSON with a -q quiet mode.
